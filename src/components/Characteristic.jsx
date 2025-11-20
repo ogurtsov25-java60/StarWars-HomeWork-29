@@ -1,9 +1,10 @@
-import aboutMe from "./AboutMe.jsx";
+import {base_url} from "../utils/constants.js";
 
 const Characteristic = ({aboutMe}) => {
 
     return (
-
+        <div>
+            <img src={`${base_url}/${aboutMe.image}`} alt={`${aboutMe.name}`} />
             <table className="table table-dark table-striped table-bordered rounded-4">
                 <tbody>
                 <tr><th>Gender</th><td>{aboutMe.gender}</td></tr>
@@ -15,6 +16,8 @@ const Characteristic = ({aboutMe}) => {
                 <tr><th>Birth Year</th><td>{aboutMe.birth_year}</td></tr>
                 </tbody>
             </table>
+        </div>
+
 
     )
 }
